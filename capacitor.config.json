@@ -1,0 +1,8 @@
+{
+  "appId": "com.aatma.chu142",
+  "appName": "142 AATMA CHU",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
